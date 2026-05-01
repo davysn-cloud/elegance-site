@@ -9,7 +9,13 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
           {/* Brand */}
           <div>
-            <h3 className="font-serif text-3xl mb-4">Elegance<br /><span className="italic text-2xl text-[#d4b896]">Salon</span></h3>
+            <a href="#inicio" className="inline-block mb-4">
+              <img
+                src="/logo.png"
+                alt="Elegance Salon"
+                className="h-12 w-auto brightness-0 invert"
+              />
+            </a>
             <p className="text-sm text-white/50 leading-relaxed">
               Onde vidas são transformadas. Beleza, confiança e amor em cada detalhe.
             </p>

@@ -8,26 +8,24 @@ export function SectionWrapper({ children, index }: { children: ReactNode, index
     offset: ["end end", "end start"]
   });
 
-  const scale = useTransform(scrollYProgress, [0, 1], [1, 0.95]);
-  const opacity = useTransform(scrollYProgress, [0, 1], [1, 0.5]);
-  const y = useTransform(scrollYProgress, [0, 1], ["0vh", "4vh"]);
-  const borderRadius = useTransform(scrollYProgress, [0, 1], ["0px", "24px"]);
+  const scale = useTransform(scrollYProgress, [0, 1], [1, 0.97]);
+  const opacity = useTransform(scrollYProgress, [0, 1], [1, 0.65]);
+  const borderRadius = useTransform(scrollYProgress, [0, 1], ["0px", "20px"]);
 
   return (
-    <motion.div 
+    <motion.div
       ref={targetRef}
-      className="sticky bottom-0 w-full"
+      className="sticky top-0 w-full"
       style={{ zIndex: index }}
     >
-      <motion.div 
-        style={{ 
-          scale, 
-          opacity, 
-          y, 
+      <motion.div
+        style={{
+          scale,
+          opacity,
           borderRadius,
-          transformOrigin: "center top" 
-        }} 
-        className="w-full h-full bg-[#f8f8f6] shadow-[0_-10px_40px_rgba(0,0,0,0.3)] overflow-hidden"
+          transformOrigin: "center top"
+        }}
+        className="w-full h-full overflow-hidden shadow-[0_4px_30px_rgba(0,0,0,0.08)]"
       >
         {children}
       </motion.div>

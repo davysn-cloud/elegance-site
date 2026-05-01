@@ -5,34 +5,19 @@ import { AnimatedHeading } from './animations/AnimatedHeading';
 
 const galleryImages = [
   {
-    src: 'https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?q=80&w=600&auto=format&fit=crop',
-    alt: 'Corte de cabelo',
-    span: 'col-span-1 row-span-1',
+    src: '/assets/galeria-equipe.png',
+    alt: 'Equipe Elegance Salon',
+    span: 'col-span-1',
   },
   {
-    src: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=600&auto=format&fit=crop',
-    alt: 'Interior do salão',
-    span: 'col-span-1 row-span-2',
+    src: '/assets/maquiagem.jpg',
+    alt: 'Maquiagem Elegance Salon',
+    span: 'col-span-1',
   },
   {
-    src: 'https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=600&auto=format&fit=crop',
+    src: 'https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=800&auto=format&fit=crop',
     alt: 'Ambiente do salão',
-    span: 'col-span-1 row-span-1',
-  },
-  {
-    src: 'https://images.unsplash.com/photo-1634449571010-02389ed0f9b0?q=80&w=600&auto=format&fit=crop',
-    alt: 'Maquiagem profissional',
-    span: 'col-span-1 row-span-1',
-  },
-  {
-    src: 'https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?q=80&w=600&auto=format&fit=crop',
-    alt: 'Penteado',
-    span: 'col-span-1 row-span-1',
-  },
-  {
-    src: 'https://images.unsplash.com/photo-1559599101-f09722fb4948?q=80&w=600&auto=format&fit=crop',
-    alt: 'Coloração',
-    span: 'col-span-1 row-span-1',
+    span: 'col-span-1',
   },
 ];
 
@@ -129,7 +114,7 @@ export function Texture() {
           </div>
 
           {/* Gallery Grid */}
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-4 auto-rows-[200px] md:auto-rows-[250px]">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4" style={{ gridAutoRows: '360px' }}>
             {galleryImages.map((img, index) => (
               <GalleryItem
                 key={index}

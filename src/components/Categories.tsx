@@ -7,6 +7,7 @@ import { AnimatedHeading } from './animations/AnimatedHeading';
 interface Professional {
   name: string;
   role: string;
+  photo: string;
 }
 
 interface Unit {
@@ -15,51 +16,46 @@ interface Unit {
   professionals: Professional[];
 }
 
+const SA = '/assets/equipe/santo-agostinho/';
+const SAV = '/assets/equipe/savassi/';
+
 const units: Unit[] = [
   {
     name: 'Santo Agostinho',
     location: 'Rua Ouro Preto, 1588',
     professionals: [
-      { name: 'Carol Drumond', role: 'Cabeleireira' },
-      { name: 'Charles Prates', role: 'Cabeleireiro' },
-      { name: 'Julia Figueroa', role: 'Cabeleireira' },
-      { name: 'João Oliver', role: 'Cabeleireiro' },
-      { name: 'Pedro Leal', role: 'Cabeleireiro' },
-      { name: 'Lucca Ferreira', role: 'Cabeleireiro' },
-      { name: 'Mari Amorim', role: 'Cabeleireira' },
-      { name: 'Marco Souza', role: 'Cabeleireiro' },
-      { name: 'Lucas Samuel', role: 'Cabeleireiro' },
-      { name: 'Marcus Vinicius', role: 'Cabeleireiro' },
-      { name: 'Sabrina Costa', role: 'Cabeleireira' },
-      { name: 'Bianca', role: 'Cabeleireira' },
-      { name: 'Carolina', role: 'Manicure' },
-      { name: 'Vanda', role: 'Manicure' },
-      { name: 'Amanda', role: 'Maquiadora' },
-      { name: 'Hellen', role: 'Maquiadora' },
+      { name: 'Carol Drumond',   role: 'Cabeleireira',  photo: `${SA}Carol Drumond.png`   },
+      { name: 'Charles Prates',  role: 'Cabeleireiro',  photo: `${SA}Charles Prates.png`  },
+      { name: 'Julia Figueroa',  role: 'Cabeleireira',  photo: `${SA}Julia Figueroa.png`  },
+      { name: 'João Oliver',     role: 'Cabeleireiro',  photo: `${SA}João Oliver.png`      },
+      { name: 'Pedro Leal',      role: 'Cabeleireiro',  photo: `${SA}Pedro Leal.png`      },
+      { name: 'Mariana Amorim', role: 'Cabeleireira',  photo: `${SA}Mariana Amorim.png`  },
+      { name: 'Marco Souza',     role: 'Cabeleireiro',  photo: `${SA}Marco Souza.png`     },
+      { name: 'Lucas Samuel',    role: 'Cabeleireiro',  photo: `${SA}Lucas Samuel.png`    },
+      { name: 'Marcus Silva',    role: 'Cabeleireiro',  photo: `${SA}Marcus Silva.png`    },
+      { name: 'Sabrina Costa',   role: 'Cabeleireira',  photo: `${SA}Sabrina Costa.png`   },
+      { name: 'Bianca Rocha',    role: 'Cabeleireira',  photo: `${SA}Bianca Rocha.png`    },
+      { name: 'Carol Vilela',    role: 'Manicure',      photo: `${SA}Carol Vilela.png`    },
+      { name: 'Amanda Marques',  role: 'Maquiadora',    photo: `${SA}Amanda Marques.png`  },
     ],
   },
   {
     name: 'Savassi',
     location: 'Rua Lavras, 226',
     professionals: [
-      { name: 'Arnaldo', role: 'Cabeleireiro / Barbeiro' },
-      { name: 'Saymon Junior', role: 'Cabeleireiro' },
-      { name: 'Estes Morais', role: 'Cabeleireira' },
-      { name: 'João Vítoli', role: 'Cabeleireiro' },
-      { name: 'Luiza Peixoto', role: 'Cabeleireira' },
-      { name: 'Nicolas Rodrigues', role: 'Cabeleireiro' },
-      { name: 'Lilian Nail', role: 'Manicure' },
-      { name: 'Silvânia', role: 'Manicure' },
-      { name: 'Bella', role: 'Maquiadora' },
+      { name: 'Arnaldo Madeira',  role: 'Cabeleireiro / Barbeiro', photo: `${SAV}Arnaldo Madeira.jpg`  },
+      { name: 'Saymon Junior',    role: 'Cabeleireiro',            photo: `${SAV}Saymon Junior.jpg`    },
+      { name: 'Ester Morais',     role: 'Cabeleireira',            photo: `${SAV}Ester Morais.jpg`     },
+      { name: 'João Vitolli',     role: 'Cabeleireiro',            photo: `${SAV}João Vitolli.jpg`     },
+      { name: 'Luiza Peixoto',    role: 'Cabeleireira',            photo: `${SAV}Luiza Peixoto.jpg`    },
+      { name: 'Nicolas Rodrigues',role: 'Cabeleireiro',            photo: `${SA}Nicolas Rodrigues.png` },
+      { name: 'Maicon Medina',    role: 'Cabeleireiro',            photo: `${SAV}Maicon Medina.jpg`    },
+      { name: 'Matheus Victor',   role: 'Cabeleireiro',            photo: `${SAV}Matheus Victor.jpg`   },
+      { name: 'Lilian',           role: 'Manicure',                photo: `${SAV}Lilian.jpg`           },
+      { name: 'Bella',            role: 'Maquiadora',              photo: `${SAV}Bella.jpg`            },
     ],
   },
 ];
-
-function getInitials(name: string) {
-  const parts = name.split(' ');
-  if (parts.length === 1) return parts[0][0];
-  return parts[0][0] + parts[parts.length - 1][0];
-}
 
 function getRoleColor(role: string) {
   if (role.toLowerCase().includes('manicure')) return 'bg-pink-100 text-pink-700';
@@ -73,14 +69,10 @@ export function Categories() {
   const isInView = useInView(ref, { once: true, margin: '-100px' });
 
   return (
-    <section id="equipe" className="min-h-screen py-32 px-8 md:px-12 bg-[#f8f8f6]">
+    <section id="equipe" className="min-h-screen py-20 md:py-32 px-6 md:px-12 bg-[#f8f8f6]">
       <div ref={ref} className="max-w-6xl mx-auto">
-        <div className="mb-16">
-          <AnimatedHeading
-            subtitle="Profissionais"
-            className="mb-4"
-            center
-          >
+        <div className="mb-10 md:mb-16">
+          <AnimatedHeading subtitle="Profissionais" className="mb-4" center>
             Nossa <span className="italic">Equipe</span>
           </AnimatedHeading>
           <motion.p
@@ -98,7 +90,7 @@ export function Categories() {
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6, delay: 0.3 }}
-          className="flex justify-center gap-4 mb-16"
+          className="flex justify-center gap-3 mb-10 md:mb-16"
         >
           {units.map((unit, index) => (
             <button
@@ -144,17 +136,18 @@ export function Categories() {
                 transition={{ duration: 0.4, delay: index * 0.04 }}
                 className="group text-center"
               >
-                {/* Avatar placeholder */}
                 <motion.div
-                  whileHover={{ scale: 1.1 }}
+                  whileHover={{ scale: 1.05 }}
                   transition={{ type: 'spring', stiffness: 300 }}
-                  className="w-20 h-20 mx-auto mb-3 bg-[#f0ebe4] rounded-full flex items-center justify-center group-hover:bg-[#b8956a] transition-colors duration-300"
+                  className="w-20 h-20 mx-auto mb-3 rounded-full overflow-hidden ring-2 ring-transparent group-hover:ring-[#b8956a] transition-all duration-300"
                 >
-                  <span className="font-serif text-xl text-[#b8956a] group-hover:text-white transition-colors duration-300">
-                    {getInitials(pro.name)}
-                  </span>
+                  <img
+                    src={pro.photo}
+                    alt={pro.name}
+                    className="w-full h-full object-cover object-top"
+                  />
                 </motion.div>
-                <h4 className="font-serif text-lg mb-1">{pro.name}</h4>
+                <h4 className="font-serif text-base mb-1 leading-tight">{pro.name}</h4>
                 <span className={`inline-block text-[10px] tracking-wider uppercase px-2 py-1 rounded-full ${getRoleColor(pro.role)}`}>
                   {pro.role}
                 </span>

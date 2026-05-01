@@ -25,7 +25,7 @@ export function Contact() {
   const isInView = useInView(ref, { once: true, margin: '-100px' });
 
   return (
-    <section id="contato" className="py-32 px-8 md:px-12 bg-[#f8f8f6]">
+    <section id="contato" className="py-20 md:py-32 px-6 md:px-12 bg-[#f8f8f6]">
       <div ref={ref} className="max-w-6xl mx-auto">
         <div className="mb-20">
           <AnimatedHeading subtitle="Venha nos visitar" center>
@@ -38,7 +38,7 @@ export function Contact() {
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="flex flex-wrap justify-center gap-12 mb-20"
+          className="flex flex-wrap justify-center gap-6 md:gap-12 mb-12 md:mb-20"
         >
           <div className="flex items-center gap-3 text-sm text-gray-600">
             <Clock size={18} className="text-[#b8956a]" />
@@ -69,8 +69,8 @@ export function Contact() {
           {locations.map((loc, index) => (
             <motion.div
               key={loc.name}
-              initial={{ clipPath: 'inset(100% 0 0 0)', opacity: 0 }}
-              animate={isInView ? { clipPath: 'inset(0% 0 0 0)', opacity: 1 } : {}}
+              initial={{ clipPath: 'inset(100% 0 0 0)' }}
+              animate={isInView ? { clipPath: 'inset(0% 0 0 0)' } : {}}
               transition={{ duration: 0.8, delay: 0.3 + index * 0.15, ease: [0.22, 1, 0.36, 1] }}
               className="border border-black/10 rounded-2xl overflow-hidden"
             >
@@ -87,7 +87,7 @@ export function Contact() {
               </div>
 
               {/* Info */}
-              <div className="p-8">
+              <div className="p-6 md:p-8">
                 <h3 className="font-serif text-2xl mb-3">{loc.name}</h3>
                 <div className="flex items-start gap-2 text-sm text-gray-600 mb-1">
                   <MapPin size={14} className="text-[#b8956a] mt-0.5 shrink-0" />

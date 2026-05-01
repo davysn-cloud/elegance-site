@@ -8,9 +8,8 @@ export function Hero() {
     <section id="inicio" className="relative h-screen w-full overflow-hidden">
       {/* Background Image with Ken Burns effect */}
       <motion.div
-        initial={{ scale: 1 }}
-        animate={{ scale: 1.15 }}
-        transition={{ duration: 25, repeat: Infinity, repeatType: 'reverse', ease: 'linear' }}
+        animate={{ scale: [1, 1.15, 1] }}
+        transition={{ duration: 25, repeat: Infinity, ease: 'easeInOut' }}
         className="absolute inset-0 bg-cover bg-center"
         style={{ backgroundImage: 'url("https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=2574&auto=format&fit=crop")' }}
       >
@@ -28,15 +27,18 @@ export function Hero() {
           Santo Agostinho & Savassi — Belo Horizonte
         </motion.p>
 
-        <motion.h1
+        <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 2.1 }}
-          className="text-white font-serif text-6xl md:text-8xl lg:text-9xl leading-none tracking-tight mb-6"
+          className="mb-6"
         >
-          Elegance<br />
-          <span className="italic text-5xl md:text-7xl lg:text-8xl">Salon</span>
-        </motion.h1>
+          <img
+            src="/logo.png"
+            alt="Elegance Salon"
+            className="w-72 md:w-96 lg:w-[28rem] h-auto brightness-0 invert mx-auto"
+          />
+        </motion.div>
 
         <motion.p
           initial={{ opacity: 0 }}

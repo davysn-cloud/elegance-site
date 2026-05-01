@@ -6,7 +6,6 @@ const navLinks = [
   { label: 'Sobre', href: '#sobre' },
   { label: 'Serviços', href: '#servicos' },
   { label: 'Equipe', href: '#equipe' },
-  { label: 'Galeria', href: '#galeria' },
   { label: 'Contato', href: '#contato' },
 ];
 
@@ -24,7 +23,7 @@ export function Navbar() {
   }, []);
 
   useEffect(() => {
-    const sectionIds = ['inicio', 'sobre', 'servicos', 'equipe', 'galeria', 'contato'];
+    const sectionIds = ['inicio', 'sobre', 'servicos', 'equipe', 'contato'];
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -69,13 +68,14 @@ export function Navbar() {
         }`}
       >
         <div className="flex items-center justify-between px-8 md:px-12">
-          <a
-            href="#inicio"
-            className={`font-serif text-2xl tracking-wider transition-colors duration-300 ${
-              scrolled ? 'text-[#1a1a1a]' : 'text-white'
-            }`}
-          >
-            Elegance
+          <a href="#inicio" className="flex items-center">
+            <img
+              src="/logo.png"
+              alt="Elegance Salon"
+              className={`h-10 w-auto transition-all duration-300 ${
+                scrolled ? 'brightness-0' : 'brightness-0 invert'
+              }`}
+            />
           </a>
 
           {/* Desktop Links */}

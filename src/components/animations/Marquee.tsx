@@ -10,7 +10,7 @@ export function Marquee({ text, speed = 30, reverse = false }: MarqueeProps) {
   const repeated = Array(4).fill(text).join('');
 
   return (
-    <div className="overflow-hidden py-6 md:py-10 select-none pointer-events-none">
+    <div className="relative overflow-hidden py-6 md:py-10 select-none pointer-events-none bg-[#f8f8f6]">
       <motion.div
         className="whitespace-nowrap font-serif text-6xl md:text-8xl text-black/[0.04]"
         animate={{ x: reverse ? ['0%', '-50%'] : ['-50%', '0%'] }}

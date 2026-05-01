@@ -2,7 +2,6 @@ import { Hero } from './components/Hero';
 import { Statement } from './components/Statement';
 import { Products } from './components/Products';
 import { Categories } from './components/Categories';
-import { Texture } from './components/Texture';
 import { Values } from './components/Values';
 import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
@@ -24,9 +23,8 @@ export default function App() {
       <SectionWrapper index={3}><Products /></SectionWrapper>
       <Marquee text="CABELO  ·  MAQUIAGEM  ·  MANICURE  ·  ELEGANCE  ·  " speed={30} reverse />
       <SectionWrapper index={4}><Categories /></SectionWrapper>
-      <SectionWrapper index={5}><Texture /></SectionWrapper>
-      <SectionWrapper index={6}><Values /></SectionWrapper>
-      <SectionWrapper index={7}><Contact /></SectionWrapper>
+      <SectionWrapper index={5}><Values /></SectionWrapper>
+      <SectionWrapper index={6}><Contact /></SectionWrapper>
       <Footer />
       <WhatsAppButton />
       <ScrollToTop />

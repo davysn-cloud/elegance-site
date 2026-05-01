@@ -60,7 +60,7 @@ export function Values() {
   };
 
   return (
-    <section className="py-32 px-8 md:px-12 bg-[#1a1a1a] text-white relative overflow-hidden">
+    <section className="py-20 md:py-32 px-6 md:px-12 bg-[#1a1a1a] text-white relative overflow-hidden">
       {/* Decorative floating elements */}
       <motion.div
         animate={{ y: [0, -20, 0], scale: [1, 1.05, 1] }}
@@ -97,16 +97,16 @@ export function Values() {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="relative max-w-2xl mx-auto"
         >
-          {/* Navigation arrows */}
+          {/* Navigation arrows — hidden on mobile, shown on md+ */}
           <button
             onClick={prev}
-            className="absolute -left-4 md:-left-14 top-1/2 -translate-y-1/2 text-white/30 hover:text-white transition-colors z-10 p-2"
+            className="hidden md:block absolute md:-left-14 top-1/2 -translate-y-1/2 text-white/30 hover:text-white transition-colors z-10 p-2"
           >
             <ChevronLeft size={28} />
           </button>
           <button
             onClick={next}
-            className="absolute -right-4 md:-right-14 top-1/2 -translate-y-1/2 text-white/30 hover:text-white transition-colors z-10 p-2"
+            className="hidden md:block absolute md:-right-14 top-1/2 -translate-y-1/2 text-white/30 hover:text-white transition-colors z-10 p-2"
           >
             <ChevronRight size={28} />
           </button>
@@ -156,8 +156,9 @@ export function Values() {
             <button
               key={i}
               onClick={() => goTo(i)}
-              className={`h-2 rounded-full transition-all duration-300 ${
-                i === current ? 'bg-[#b8956a] w-6' : 'bg-white/30 hover:bg-white/50 w-2'
+              aria-label={`Depoimento ${i + 1}`}
+              className={`h-3 md:h-2 rounded-full transition-all duration-300 ${
+                i === current ? 'bg-[#b8956a] w-8 md:w-6' : 'bg-white/30 hover:bg-white/50 w-3 md:w-2'
               }`}
             />
           ))}
