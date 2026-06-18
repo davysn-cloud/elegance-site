@@ -1,7 +1,7 @@
-import { motion } from 'motion/react';
+﻿import { motion } from 'motion/react';
 import { MessageCircle } from 'lucide-react';
 
-const WHATSAPP_LINK = 'https://wa.me/5531999999999?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio.';
+const WHATSAPP_LINK = 'https://wa.me/5531984459750?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio.';
 
 export function WhatsAppButton() {
   return (
@@ -24,7 +24,7 @@ export function WhatsAppButton() {
         className="absolute inset-0 rounded-full bg-[#25D366]"
       />
       <MessageCircle size={20} className="shrink-0 relative z-10" />
-      <span className="text-sm font-medium hidden sm:inline relative z-10">Agendar Horário</span>
+      <span className="text-sm font-medium hidden sm:inline relative z-10">Agendar HorÃ¡rio</span>
     </motion.a>
   );
 }

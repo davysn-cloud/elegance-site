@@ -1,8 +1,8 @@
-import { AnimatePresence, motion } from 'motion/react';
+﻿import { AnimatePresence, motion } from 'motion/react';
 import { MessageCircle } from 'lucide-react';
 import { useEffect, useState } from 'react';
 
-const WHATSAPP_LINK = 'https://wa.me/5531999999999?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio.';
+const WHATSAPP_LINK = 'https://wa.me/5531984459750?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio.';
 
 // Imagens horizontais (landscape) usadas no slideshow de fundo
 const HERO_IMAGES = [

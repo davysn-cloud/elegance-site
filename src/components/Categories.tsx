@@ -1,4 +1,4 @@
-import { useState } from 'react';
+﻿import { useState } from 'react';
 import { motion, useInView, AnimatePresence } from 'motion/react';
 import { useRef } from 'react';
 import { MapPin } from 'lucide-react';
@@ -27,7 +27,7 @@ const units: Unit[] = [
       { name: 'Carol Drumond',   role: 'Cabeleireira',  photo: `${SA}Carol Drumond.png`   },
       { name: 'Charles Prates',  role: 'Cabeleireiro',  photo: `${SA}Charles Prates.png`  },
       { name: 'Julia Figueroa',  role: 'Cabeleireira',  photo: `${SA}Julia Figueroa.png`  },
-      { name: 'João Oliver',     role: 'Cabeleireiro',  photo: `${SA}João Oliver.png`      },
+      { name: 'JoÃ£o Oliver',     role: 'Cabeleireiro',  photo: `${SA}JoÃ£o Oliver.png`      },
       { name: 'Pedro Leal',      role: 'Cabeleireiro',  photo: `${SA}Pedro Leal.png`      },
       { name: 'Mariana Amorim', role: 'Cabeleireira',  photo: `${SA}Mariana Amorim.png`  },
       { name: 'Marco Souza',     role: 'Cabeleireiro',  photo: `${SA}Marco Souza.png`     },
@@ -46,7 +46,7 @@ const units: Unit[] = [
       { name: 'Arnaldo Madeira',  role: 'Cabeleireiro / Barbeiro', photo: `${SAV}Arnaldo Madeira.jpg`  },
       { name: 'Saymon Junior',    role: 'Cabeleireiro',            photo: `${SAV}Saymon Junior.jpg`    },
       { name: 'Ester Morais',     role: 'Cabeleireira',            photo: `${SAV}Ester Morais.jpg`     },
-      { name: 'João Vitolli',     role: 'Cabeleireiro',            photo: `${SAV}João Vitolli.jpg`     },
+      { name: 'JoÃ£o Vitolli',     role: 'Cabeleireiro',            photo: `${SAV}JoÃ£o Vitolli.jpg`     },
       { name: 'Luiza Peixoto',    role: 'Cabeleireira',            photo: `${SAV}Luiza Peixoto.jpg`    },
       { name: 'Nicolas Rodrigues',role: 'Cabeleireiro',            photo: `${SA}Nicolas Rodrigues.png` },
       { name: 'Maicon Medina',    role: 'Cabeleireiro',            photo: `${SAV}Maicon Medina.jpg`    },
@@ -164,7 +164,7 @@ export function Categories() {
           className="text-center mt-16"
         >
           <a
-            href="https://wa.me/5531999999999?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio."
+            href="https://wa.me/5531984459750?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio."
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block border border-[#b8956a] text-[#b8956a] hover:bg-[#b8956a] hover:text-white px-8 py-3 text-xs tracking-[0.15em] uppercase transition-colors duration-300 rounded-full"

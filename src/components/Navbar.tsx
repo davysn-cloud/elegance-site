@@ -1,10 +1,10 @@
-import { useState, useEffect } from 'react';
+﻿import { useState, useEffect } from 'react';
 import { motion, AnimatePresence, useScroll, useTransform } from 'motion/react';
 import { Menu, X } from 'lucide-react';
 
 const navLinks = [
   { label: 'Sobre', href: '#sobre' },
-  { label: 'Serviços', href: '#servicos' },
+  { label: 'ServiÃ§os', href: '#servicos' },
   { label: 'Equipe', href: '#equipe' },
   { label: 'Contato', href: '#contato' },
 ];
@@ -159,13 +159,13 @@ export function Navbar() {
 
               <div className="absolute bottom-8 left-8 right-8">
                 <a
-                  href="https://wa.me/5531999999999?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio."
+                  href="https://wa.me/5531984459750?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio."
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => setMenuOpen(false)}
                   className="block text-center bg-[#b8956a] text-white py-3 text-xs tracking-[0.15em] uppercase rounded-full"
                 >
-                  Agendar Horário
+                  Agendar HorÃ¡rio
                 </a>
               </div>
             </motion.div>
