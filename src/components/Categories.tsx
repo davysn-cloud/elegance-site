@@ -1,4 +1,4 @@
-﻿import { useState } from 'react';
+import { useState } from 'react';
 import { motion, useInView, AnimatePresence } from 'motion/react';
 import { useRef } from 'react';
 import { MapPin } from 'lucide-react';
@@ -27,7 +27,7 @@ const units: Unit[] = [
       { name: 'Carol Drumond',   role: 'Cabeleireira',  photo: `${SA}Carol Drumond.png`   },
       { name: 'Charles Prates',  role: 'Cabeleireiro',  photo: `${SA}Charles Prates.png`  },
       { name: 'Julia Figueroa',  role: 'Cabeleireira',  photo: `${SA}Julia Figueroa.png`  },
-      { name: 'JoÃ£o Oliver',     role: 'Cabeleireiro',  photo: `${SA}JoÃ£o Oliver.png`      },
+      { name: 'João Oliver',     role: 'Cabeleireiro',  photo: `${SA}João Oliver.png`      },
       { name: 'Pedro Leal',      role: 'Cabeleireiro',  photo: `${SA}Pedro Leal.png`      },
       { name: 'Mariana Amorim', role: 'Cabeleireira',  photo: `${SA}Mariana Amorim.png`  },
       { name: 'Marco Souza',     role: 'Cabeleireiro',  photo: `${SA}Marco Souza.png`     },
@@ -46,7 +46,7 @@ const units: Unit[] = [
       { name: 'Arnaldo Madeira',  role: 'Cabeleireiro / Barbeiro', photo: `${SAV}Arnaldo Madeira.jpg`  },
       { name: 'Saymon Junior',    role: 'Cabeleireiro',            photo: `${SAV}Saymon Junior.jpg`    },
       { name: 'Ester Morais',     role: 'Cabeleireira',            photo: `${SAV}Ester Morais.jpg`     },
-      { name: 'JoÃ£o Vitolli',     role: 'Cabeleireiro',            photo: `${SAV}JoÃ£o Vitolli.jpg`     },
+      { name: 'João Vitolli',     role: 'Cabeleireiro',            photo: `${SAV}João Vitolli.jpg`     },
       { name: 'Luiza Peixoto',    role: 'Cabeleireira',            photo: `${SAV}Luiza Peixoto.jpg`    },
       { name: 'Nicolas Rodrigues',role: 'Cabeleireiro',            photo: `${SA}Nicolas Rodrigues.png` },
       { name: 'Maicon Medina',    role: 'Cabeleireiro',            photo: `${SAV}Maicon Medina.jpg`    },

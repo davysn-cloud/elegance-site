@@ -1,4 +1,4 @@
-﻿import { Instagram, MessageCircle } from 'lucide-react';
+import { Instagram, MessageCircle } from 'lucide-react';
 
 const WHATSAPP_LINK = 'https://wa.me/5531984459750?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio.';
 
@@ -17,7 +17,7 @@ export function Footer() {
               />
             </a>
             <p className="text-sm text-white/50 leading-relaxed">
-              Onde vidas sÃ£o transformadas. Beleza, confianÃ§a e amor em cada detalhe.
+              Onde vidas são transformadas. Beleza, confiança e amor em cada detalhe.
             </p>
           </div>
 
@@ -34,7 +34,7 @@ export function Footer() {
                 Rua Lavras, 226
               </p>
               <p className="text-white/40 text-xs mt-4">
-                TerÃ§a a Sexta â€” 9h Ã s 19h
+                Terça a Sexta — 9h às 19h
               </p>
             </div>
           </div>

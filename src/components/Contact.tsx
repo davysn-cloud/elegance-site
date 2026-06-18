@@ -1,4 +1,4 @@
-﻿import { motion, useInView } from 'motion/react';
+import { motion, useInView } from 'motion/react';
 import { useRef } from 'react';
 import { MapPin, Clock, Phone, Instagram, MessageCircle } from 'lucide-react';
 import { AnimatedHeading } from './animations/AnimatedHeading';
@@ -8,13 +8,13 @@ const WHATSAPP_LINK = 'https://wa.me/5531984459750?text=Ol%C3%A1!%20Gostaria%20d
 const locations = [
   {
     name: 'Unidade Santo Agostinho',
-    address: 'Rua Ouro Preto, 1588 â€“ Santo Agostinho',
+    address: 'Rua Ouro Preto, 1588 – Santo Agostinho',
     cep: 'CEP 30170-048',
     mapEmbed: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3750.7!2d-43.9419!3d-19.9367!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTnCsDU2JzEyLjEiUyA0M8KwNTYnMzAuOCJX!5e0!3m2!1spt-BR!2sbr!4v1',
   },
   {
     name: 'Unidade Savassi',
-    address: 'Rua Lavras, 226 â€“ SÃ£o Pedro',
+    address: 'Rua Lavras, 226 – São Pedro',
     cep: 'CEP 30330-010',
     mapEmbed: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3750.7!2d-43.9369!3d-19.9367!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTnCsDU2JzEyLjEiUyA0M8KwNTYnMTMuMyJX!5e0!3m2!1spt-BR!2sbr!4v1',
   },
@@ -29,7 +29,7 @@ export function Contact() {
       <div ref={ref} className="max-w-6xl mx-auto">
         <div className="mb-20">
           <AnimatedHeading subtitle="Venha nos visitar" center>
-            Contato & <span className="italic">LocalizaÃ§Ã£o</span>
+            Contato & <span className="italic">Localização</span>
           </AnimatedHeading>
         </div>
 
@@ -42,7 +42,7 @@ export function Contact() {
         >
           <div className="flex items-center gap-3 text-sm text-gray-600">
             <Clock size={18} className="text-[#b8956a]" />
-            <span>TerÃ§a a Sexta â€” 9h Ã s 19h</span>
+            <span>Terça a Sexta — 9h às 19h</span>
           </div>
           <a
             href="https://instagram.com/elegancesalonbh"
