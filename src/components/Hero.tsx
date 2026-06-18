@@ -1,20 +1,47 @@
-import { motion } from 'motion/react';
+import { AnimatePresence, motion } from 'motion/react';
 import { MessageCircle } from 'lucide-react';
+import { useEffect, useState } from 'react';
 
 const WHATSAPP_LINK = 'https://wa.me/5531999999999?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio.';
 
+// Imagens horizontais (landscape) usadas no slideshow de fundo
+const HERO_IMAGES = [
+  '/imagens/IMG_8110.JPG.jpeg',
+  '/imagens/IMG_9812.JPG.jpeg',
+  '/imagens/IMG_9814.JPG.jpeg',
+  '/imagens/IMG_9815.JPG.jpeg',
+];
+
+const SLIDE_DURATION = 5000; // troca a cada 5 segundos
+
 export function Hero() {
+  const [current, setCurrent] = useState(0);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setCurrent((prev) => (prev + 1) % HERO_IMAGES.length);
+    }, SLIDE_DURATION);
+    return () => clearInterval(interval);
+  }, []);
+
   return (
     <section id="inicio" className="relative h-screen w-full overflow-hidden">
-      {/* Background Image with Ken Burns effect */}
-      <motion.div
-        animate={{ scale: [1, 1.15, 1] }}
-        transition={{ duration: 25, repeat: Infinity, ease: 'easeInOut' }}
-        className="absolute inset-0 bg-cover bg-center"
-        style={{ backgroundImage: 'url("https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=2574&auto=format&fit=crop")' }}
-      >
-        <div className="absolute inset-0 bg-black/40" />
-      </motion.div>
+      {/* Background slideshow com crossfade suave + Ken Burns */}
+      <AnimatePresence>
+        <motion.div
+          key={current}
+          initial={{ opacity: 0, scale: 1 }}
+          animate={{ opacity: 1, scale: 1.12 }}
+          exit={{ opacity: 0 }}
+          transition={{
+            opacity: { duration: 1.5, ease: 'easeInOut' },
+            scale: { duration: 7, ease: 'easeOut' },
+          }}
+          className="absolute inset-0 bg-cover bg-center"
+          style={{ backgroundImage: `url("${HERO_IMAGES[current]}")` }}
+        />
+      </AnimatePresence>
+      <div className="absolute inset-0 bg-black/75" />
 
       {/* Content */}
       <div className="relative z-10 h-full flex flex-col justify-center items-center text-center px-8">
@@ -46,7 +73,7 @@ export function Hero() {
           transition={{ duration: 0.8, delay: 2.3 }}
           className="text-white/80 text-sm md:text-base max-w-md mb-10"
         >
-          Onde vidas são transformadas. Beleza, confiança e amor em cada detalhe.
+          Onde vidas são transformadas.<br />Beleza, confiança e amor em cada detalhe.
         </motion.p>
 
         <motion.a
